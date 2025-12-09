@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twilio Voice Demo</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div class="card">
+      <h3>Browser ↔ Mobile (talk live)</h3>
+      <label for="voiceTo">Destination number (E.164, e.g. +15551234567)</label>
+      <input id="voiceTo" type="tel" placeholder="+15551234567" />
+      <div class="row">
+        <button id="voiceCallBtn">Call from browser</button>
+        <button id="hangupBtn" class="secondary">Hang up</button>
+      </div>
+      <pre id="voiceStatus">Initializing...</pre>
+    </div>
+
+    <div class="card">
+      <h3>Server-triggered call (plays demo TwiML)</h3>
+      <label for="toNumber">Destination number (optional)</label>
+      <input
+        id="toNumber"
+        type="tel"
+        placeholder="Destination number (e.g. +15551234567)"
+      />
+      <button id="callBtn">Call now</button>
+      <pre id="result"></pre>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
